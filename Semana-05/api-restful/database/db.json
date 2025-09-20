@@ -1,0 +1,155 @@
+{
+  "tickets": [
+    {
+      "id": "f4c24ec9-1857-4548-9dc6-5e3ef5a06825",
+      "title": "Error en login",
+      "description": "El usuario no puede iniciar sesión",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "6c5f4db5-ae75-4ab4-a7c6-02ce0fd2a9f7",
+      "title": "Prueba de correo",
+      "description": "Verificando si llega el email",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "5fb00a84-1734-4e55-b666-8c5841a453c9",
+      "title": "Correo",
+      "description": "Verificacion en dos pasos",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "d40f253e-60ed-4f35-a434-0214a661602f",
+      "title": "Correo",
+      "description": "Verificacion en dos pasos",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "af418de7-e368-4c62-8d05-056bb9305afd",
+      "title": "Correo",
+      "description": "Verificacion en dos pasos",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "b340d36c-0393-468e-bb23-4886de4ad7e4",
+      "title": "Correo",
+      "description": "Verificacion en dos pasos",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "1b47cf4b-731d-4a32-81d6-bb0078ccb358",
+      "title": "Correo de Autenticacion",
+      "description": "Verificacion en dos pasos y seguridad",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "1be27ece-c5e8-4738-99ce-c9154dbc5849",
+      "title": "Correo de Autenticacion",
+      "description": "Verificacion en dos pasos y seguridad",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "cc7ec05a-98ac-4335-97b4-4b3d362098ae",
+      "title": "Problema en API",
+      "description": "Error en la respuesta",
+      "status": "asignado",
+      "priority": "high",
+      "assignedUser": "Juan Pérez"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "73f903c2-bc2b-4788-a6b0-66ac1077a140",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "d26923dc-f8ed-408d-aa85-cd8e4bb00ea3"
+    },
+    {
+      "id": "c61ee90b-f3fa-4b43-983a-f496758db1a5",
+      "type": "email",
+      "message": "El ticket d26923dc-f8ed-408d-aa85-cd8e4bb00ea3 fue asignado a Anjeli Verastigue Tejeda",
+      "status": "pending",
+      "ticketId": "d26923dc-f8ed-408d-aa85-cd8e4bb00ea3"
+    },
+    {
+      "id": "533d3f2c-ce17-4bf0-b0bd-703b15c39aa7",
+      "type": "push",
+      "message": "El ticket d26923dc-f8ed-408d-aa85-cd8e4bb00ea3 cambió a asignado",
+      "status": "pending",
+      "ticketId": "d26923dc-f8ed-408d-aa85-cd8e4bb00ea3"
+    },
+    {
+      "id": "8eb6ac0d-59d1-4da9-95c1-b447c3108a63",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error en login",
+      "status": "pending",
+      "ticketId": "f4c24ec9-1857-4548-9dc6-5e3ef5a06825"
+    },
+    {
+      "id": "8a752f13-6c17-4a43-89c1-b716a2bd6337",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de correo",
+      "status": "pending",
+      "ticketId": "6c5f4db5-ae75-4ab4-a7c6-02ce0fd2a9f7"
+    },
+    {
+      "id": "883b6e9f-2d0b-4e56-ab0b-7ba7cfac073f",
+      "type": "email",
+      "message": "Nuevo ticket creado: Correo",
+      "status": "pending",
+      "ticketId": "5fb00a84-1734-4e55-b666-8c5841a453c9"
+    },
+    {
+      "id": "11404791-3c08-4d85-bf77-7c4ffdc9931a",
+      "type": "email",
+      "message": "Nuevo ticket creado: Correo",
+      "status": "pending",
+      "ticketId": "d40f253e-60ed-4f35-a434-0214a661602f"
+    },
+    {
+      "id": "4d2567d7-3edc-43a6-8aca-d46432e11a92",
+      "type": "email",
+      "message": "Nuevo ticket creado: Correo",
+      "status": "pending",
+      "ticketId": "af418de7-e368-4c62-8d05-056bb9305afd"
+    },
+    {
+      "id": "74e864b8-d05f-44ed-87ae-29999c3b1fd9",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema en API",
+      "status": "pending",
+      "ticketId": "cc7ec05a-98ac-4335-97b4-4b3d362098ae"
+    },
+    {
+      "id": "e25bb793-eec6-4752-90cf-4a5c27d88aed",
+      "type": "email",
+      "message": "El ticket cc7ec05a-98ac-4335-97b4-4b3d362098ae fue asignado a Juan Pérez",
+      "status": "pending",
+      "ticketId": "cc7ec05a-98ac-4335-97b4-4b3d362098ae"
+    },
+    {
+      "id": "f3ea3d8a-9526-4711-8b7f-7313312838a6",
+      "type": "push",
+      "message": "El ticket cc7ec05a-98ac-4335-97b4-4b3d362098ae cambió a asignado",
+      "status": "pending",
+      "ticketId": "cc7ec05a-98ac-4335-97b4-4b3d362098ae"
+    }
+  ]
+}
